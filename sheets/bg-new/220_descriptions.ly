@@ -1270,7 +1270,6 @@
         }
       }
       
-     
       \vspace #0.5
       \line {
         \justify {

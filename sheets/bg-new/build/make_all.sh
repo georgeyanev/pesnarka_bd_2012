@@ -133,7 +133,7 @@ cat \
     ../165_malkiyat_planinski_izvor.ly \
     ../167_2_kazhi_mi_svetal_bozhii_lach_155_radost_za_dushata.ly \
     ../168_kazhi_mi_ti_istinata_II_sensa.ly \
-    ../169_1_2_kazhi_mi_ti_isinata_III_az_moga_da_disham.ly \
+    ../169_1_2_kazhi_mi_ti_isinata_III_senza_az_moga_da_disham.ly \
     ../170_vyara_svetla_I_II.ly \
     ../171_milost_blagost_svoboda_e_potrebna_za_dushata.ly \
     ../173_malkata_bubolechka_174_3_radost_da_bih_te_slushal_slusham_pismoto.ly \
