@@ -5,7 +5,6 @@
 \bookpart {
   \label #'ref164
   \tocItem \markup "Песен на детето"
-  \tocItem \markup "Берхан-Ази"
   \paper {
     print-all-headers = ##t
     print-page-number = ##t
