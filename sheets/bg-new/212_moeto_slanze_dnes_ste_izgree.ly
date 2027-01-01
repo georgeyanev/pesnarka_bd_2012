@@ -30,7 +30,8 @@
       g''8. (   f''8 ) e''8. |
       d''8. (   e''8 )   fis''16 ( [
       e''16  d''16 ) ] | % 11
-      \shape #'((0 . 0.5) (0 . 0.5) (0 . 0) (0 . 0.5)) Slur
+      % flatter long slur; its left side stays steep so that it passes above the natural sign
+      \shape #'((0 . 0.9) (-2 . 0.2) (0 . -1.5) (0 . 0.5)) Slur
       cis''8. \=1( ~   cis''8  b''8. ~  | % 12
       b''8.  a''16 [  g''16 ]  fis''16
       [  e''16  d''16 ]  | % 13
