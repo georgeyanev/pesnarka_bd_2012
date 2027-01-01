@@ -697,6 +697,8 @@
                 \clef treble
                 \key e \major
                 \time 3/2
+                % raise the tempo text a little above the staff (default is 0.8)
+                \once \override Score.MetronomeMark.padding = #1.5
                 \tempo "Andante cantabile"
                 \autoBeamOff
                 b'4  b'4 e''2.  dis''4 | % 258
