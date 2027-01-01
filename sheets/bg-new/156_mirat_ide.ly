@@ -116,7 +116,8 @@
       a4. bes8\! | \break
 
       c2 | \noBreak
-      \acciaccatura { c8 } \tempo "rit." bes \tenuto[a\tenuto] bes\tenuto[c\tenuto] \noBreak
+      \acciaccatura { c8 } \once \override Score.MetronomeMark.outside-staff-padding = #1.3
+      \tempo "rit." bes \tenuto[a\tenuto] bes\tenuto[c\tenuto] \noBreak
       d2\f \noBreak
       d,8^\markup{ \huge \italic {largamente} }\p[ees16 d] cis8[d]  | \noBreak
       \acciaccatura { c' } bes4. a8 | \noBreak
