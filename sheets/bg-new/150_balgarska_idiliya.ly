@@ -121,8 +121,9 @@
       \repeat volta 2 {
         \tempo "Largo"
         \slurNeutral d'4 g4.^\markup{
-          \override #'(baseline-skip . 2)
-          \column {\flat \musicglyph #"scripts.trill"}
+          % baseline-skip keeps the two signs from touching
+          \override #'(baseline-skip . 3.1)
+          \center-column {\fontsize #-3 \flat \musicglyph #"scripts.trill"}
 
         }(f8) | \noBreak
         \time 4/4 f8.([ees16]) ees8.([d16]) d8.([c16]) d8.\prall([c16]) | \noBreak
