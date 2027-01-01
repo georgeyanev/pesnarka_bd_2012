@@ -488,7 +488,7 @@
             }
             \markup \vspace #2
 
-            \label #'ref195
+            \label #'ref196
             \tocItem \markup "     Шести Божествен ден "
 
             \include "include/bookpart-paper.ily"

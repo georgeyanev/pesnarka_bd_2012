@@ -4,8 +4,8 @@
 \include "include/globals.ily"
 
 \bookpart {
-  \label #'ref146
-  \tocItem \markup "Българска рапсодия I."
+  \label #'ref146_1
+  \tocItem \markup "Българска рапсодия I"
   \include "include/bookpart-paper.ily"
   \score {
     \include "include/score-layout.ily"
@@ -258,7 +258,7 @@
     }
 
     \header {
-      title = \titleFunc #'ref_desc_14 "Българска рапсодия I " "Bălgarska rapsodija I"
+      title = \titleFunc #'ref_desc_4 "Българска рапсодия I " "Bălgarska rapsodija I"
     }
 
     \midi{}
