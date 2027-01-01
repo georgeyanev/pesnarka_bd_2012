@@ -58,6 +58,12 @@
       \omit Score.TimeSignature
       \cadenzaOn % allows custom bar lines
 
+      % smaller grace notes; the beams are made thinner too, otherwise the two lines merge into one
+      $(add-grace-property 'Voice 'NoteHead 'font-size -5)
+      $(add-grace-property 'Voice 'Accidental 'font-size -6) % default -4 touches the beam above
+      $(add-grace-property 'Voice 'Stem 'length-fraction 0.5) % stem length
+      $(add-grace-property 'Voice 'Beam 'length-fraction 0.55) % distance between the two beams
+      $(add-grace-property 'Voice 'Beam 'beam-thickness 0.25) % default for grace notes is 0.384
 
       \acciaccatura g'8 (a2 \tuplet 3/2 { g8 [f g] } \bar "|"
       a4) a2 g4 a4 \bar "|"
@@ -95,7 +101,7 @@
 
       \stemUp a8([ bes?16 c] a8  [g]) f8([ e? a g]) f4.( e8 d[ e16 f] d4) d2 \bar "|"  \break
 
-      \stemNeutral \slurDown a'4.( g8[ f16 g] \acciaccatura { a16 [b!] } c4) \slurNeutral b!8([ c]  a2)  a4 \stemUp b \bar "|"
+      \stemNeutral \slurDown \once \override Slur.positions = #'(-1 . -2) a'4.( g8[ f16 g] \acciaccatura { a16 [b!] } c4) \slurNeutral b!8([ c]  a2)  a4 \stemUp b \bar "|"
       \stemNeutral c4( d \appoggiatura d8 c4 b!8[ c]) a2 g4 a \bar "|"  \break
 
       a8([ bes?16 c a8 g]) f([ e a g] f4. e8) \bar "|"
