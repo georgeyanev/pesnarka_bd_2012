@@ -52,9 +52,6 @@
   }
 
 
-  \label #'ref221
-
-
   \markuplist \abs-fontsize #11 {
     \override #'(padding . 2) % horizontal distance
     \override #'(baseline-skip . 3.8) % vertical distance

@@ -182,6 +182,8 @@
         g'8  fis'8  e'4  d'4 \caesura \time 3/4 \break
         \bar ".|:-||"
         | % 7
+        % raise the tempo text a little above the staff (default is 0.8)
+        \once \override Score.MetronomeMark.padding = #1.5
         \tempo "Più mosso"
         d'4  d'4.  d'8 | % 8
         d'4  d'2 | % 9

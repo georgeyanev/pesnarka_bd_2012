@@ -79,7 +79,8 @@
       \with-link #'ref020 \fill-with-pattern #1 #RIGHT . "Братство, единство" \page-ref #'ref020 "000" "?"
       \with-link #'ref120 \fill-with-pattern #1 #RIGHT . "Буря" \page-ref #'ref120 "000" "?"
       \with-link #'ref150 \fill-with-pattern #1 #RIGHT . "Българска идилия" \page-ref #'ref150 "000" "?"
-      \with-link #'ref146 \fill-with-pattern #1 #RIGHT . "Българска рапсодия" \page-ref #'ref146 "000" "?"
+      \with-link #'ref146_1 \fill-with-pattern #1 #RIGHT . "Българска рапсодия I" \page-ref #'ref146_1 "000" "?"
+      \with-link #'ref146_2 \fill-with-pattern #1 #RIGHT . "Българска рапсодия II" \page-ref #'ref146_2 "000" "?"
       \with-link #'ref081 \fill-with-pattern #1 #RIGHT . "В зорите на живота" \page-ref #'ref081 "000" "?"
       \with-link #'ref080_1 \fill-with-pattern #1 #RIGHT . "В мрак тъмнота" \page-ref #'ref080_1 "000" "?"
       \with-link #'ref094 \fill-with-pattern #1 #RIGHT . "В начало бе Словото" \page-ref #'ref094 "000" "?"
@@ -100,13 +101,13 @@
       \with-link #'ref078 \fill-with-pattern #1 #RIGHT . "Грее, грее" \page-ref #'ref078 "000" "?"
       \with-link #'ref174_1 \fill-with-pattern #1 #RIGHT . "Да бих Тe слушал" \page-ref #'ref174_1 "000" "?"
       \with-link #'ref110_1 \fill-with-pattern #1 #RIGHT . "Да имаш вяра" \page-ref #'ref110_1 "000" "?"
-       \with-link #'ref092_2 \fill-with-pattern #1 #RIGHT . "Давай, давай" \page-ref #'ref092_2 "000" "?"
 
 
     }
     \hspace #2.6
     \override #'(baseline-skip . 3) \column {
      
+      \with-link #'ref092_2 \fill-with-pattern #1 #RIGHT . "Давай, давай" \page-ref #'ref092_2 "000" "?"
       \with-link #'ref118_1 \fill-with-pattern #1 #RIGHT . "Денят иде" \page-ref #'ref118_1 "000" "?"
       \with-link #'ref182 \fill-with-pattern #1 #RIGHT . "Десет теми" \page-ref #'ref182 "000" "?"
       \with-link #'ref063 \fill-with-pattern #1 #RIGHT . "Дишай дълбоко" \page-ref #'ref063 "000" "?"
@@ -150,7 +151,6 @@
       \with-link #'ref165 \fill-with-pattern #1 #RIGHT . "Малкият планински извор" \page-ref #'ref165 "000" "?"
       \with-link #'ref162 \fill-with-pattern #1 #RIGHT . "Марш на светлите сили" \page-ref #'ref162 "000" "?"
        \with-link #'ref254 \fill-with-pattern #1 #RIGHT . "Марш на светлите сили II" \page-ref #'ref254 "000" "?"
-      \with-link #'ref080 \fill-with-pattern #1 #RIGHT . "Махар Бену Аба" \page-ref #'ref080 "000" "?"
 
 
 

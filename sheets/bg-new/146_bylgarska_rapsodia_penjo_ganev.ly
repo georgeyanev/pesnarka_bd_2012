@@ -3,7 +3,7 @@
 \include "include/globals.ily"
 
 \bookpart {
-  \label #'ref146
+  \label #'ref146_2
   \tocItem \markup "Българска рапсодия II"
   \paper {
     print-all-headers = ##t

@@ -40,6 +40,7 @@
       g8 g8. | \bar ":|."
 
       \time 8/16 \break
+      \once \override Score.MetronomeMark.padding = #1.5
       \tempo "Meno mosso" c,8. d8(ees8.) |
       fis8. g8 (g8.) |
       fis8. ees8 fis8. |
